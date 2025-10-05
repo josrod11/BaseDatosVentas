@@ -28,7 +28,7 @@ El sistema se basa en un esquema relacional con las siguientes tablas y relacion
 ## 🛠️ Cómo Empezar
 
 1.  Asegúrate de tener instalado **SQL Server** y **SQL Server Management Studio (SSMS)** o **Azure Data Studio**.
-2.  Copia y pega el contenido del archivo `script_sistema_ventas.sql` en una nueva ventana de consulta.
+2.  Copia y pega el contenido del archivo `sisventa.sql` en una nueva ventana de consulta.
 3.  Ejecuta el script de principio a fin.
 4.  ¡Explora las consultas al final del script para ver los resultados!
 
