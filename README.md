@@ -6,7 +6,7 @@ El objetivo principal es entender la arquitectura de un sistema de ventas sencil
 
 ## 🚀 Lo que aprenderás
 
-Este repositorio incluye el script completo (`script_sistema_ventas.sql`) para:
+Este repositorio incluye el script completo (`Sisventa.sql`) para:
 
 1.  **Crear la Base de Datos:** Usando la instrucción `CREATE DATABASE`.
 2.  **Modelar Entidades:** Definir las cuatro tablas clave de un sistema de ventas: **Clientes**, **Productos**, **Venta** y **DetalleVenta**.
@@ -28,7 +28,7 @@ El sistema se basa en un esquema relacional con las siguientes tablas y relacion
 ## 🛠️ Cómo Empezar
 
 1.  Asegúrate de tener instalado **SQL Server** y **SQL Server Management Studio (SSMS)** o **Azure Data Studio**.
-2.  Copia y pega el contenido del archivo `sisventa.sql` en una nueva ventana de consulta.
+2.  Copia y pega el contenido del archivo `Sisventa.sql` en una nueva ventana de consulta.
 3.  Ejecuta el script de principio a fin.
 4.  ¡Explora las consultas al final del script para ver los resultados!
 
